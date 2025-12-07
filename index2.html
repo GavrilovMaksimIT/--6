@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+    body {
+      margin: 0;
+      background: #18036e;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(6, 120px);
+      grid-auto-rows: 120px;
+      gap: 8px;
+      padding: 20px;
+    }
+
+    .tile {
+      color: #fff;
+      display: flex;
+      align-items: flex-end;
+      padding: 10px;
+      font-size: 14px;
+      box-sizing: border-box;
+    }
+
+    .w2 { grid-column: span 2; }
+    .h2 { grid-row: span 2; }
+
+    .win     { background:#0f582a; }
+    .main { background:#78079a; }
+    .play        { background:#1a537b; }
+    .store     { background:#b48b04; }
+    .people    { background:#704636; }
+    .photos    { background:#00828b; }
+    .maps      { background:#62204b; }
+    .call       { background:#41b643; }
+    .msg       { background:#720e4d; }
+    .play1   { background:#3aaa35; }
+    .sports    { background:#7446b9; }
+    .glav   { background:#5d1f6c; }
+    .weather   { background:#0008ff; }
+    .news      { background:#b02129; }
+    .bigg    { background:#07211e; }
+    .small     { background:#185114; }
+    .smalll    { background:#a00080; }
+    .big      { background:#000000; }
+  </style>
+</head>
+<body>
+    <div class="grid">
+    <div class="tile win w2">Виндовс</div>
+    <div class="tile main">Майкрасофт</div>
+    <div class="tile play">Игры</div>
+    <div class="tile store">Магазин</div>
+
+    <div class="tile people">Люди</div>
+    <div class="tile photos w2">Фото</div>
+    <div class="tile maps">Карты</div>
+    <div class="tile call">Звонок</div>
+
+    <div class="tile msg">Написать кенту</div>
+    <div class="tile play1">Игры</div>
+    <div class="tile sports w2">Спорт</div>
+
+    <div class="tile glav w2">Главная</div>
+    <div class="tile weather w2">погода</div>
+    <div class="tile news w2">Новости</div>
+
+    <div class="tile big h2 w2">Большой</div>
+    <div class="tile bigg h2 w2">большой</div>
+    <div class="tile small">Маленький</div>
+    <div class="tile smalll">Маленький</div>
+  </div>
+</body>
+</html>

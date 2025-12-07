@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Легко</title>
+  <style>
+    body {
+      margin: 0;
+    }
+
+    .layout {
+      display: grid;
+      height: 100vh;
+      background: #04ec7c;
+      grid-template-columns: 120px 1fr 120px;
+      grid-template-rows: 60px 1fr 60px;
+      grid-template-areas:
+        "left  top    right"
+        "left  center right"
+        "left  bottom right";
+      gap: 4px;
+    }
+
+    .left   { grid-area: left;   }
+    .top    { grid-area: top;    }
+    .right  { grid-area: right;  }
+    .bottom { grid-area: bottom; }
+    .center { grid-area: center; }
+
+    .cell {
+      border: 3px solid #83c5ff;
+      padding: 4px;
+      font-family: sans-serif;
+      font-size: 14px;
+    }
+  </style>
+</head>
+<body>
+  <div class="layout">
+    <div class="cell left">Меню</div>
+    <div class="cell top">Вверх</div>
+    <div class="cell right">Право</div>
+    <div class="cell bottom">низ</div>
+    <div class="cell center">Середина</div>
+  </div>
+</body>
+</html>
